@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Player and Download</title>
+    <style>
+        .media-container {
+            max-width: 640px;
+            margin: 20px auto;
+            font-family: sans-serif;
+        }
+        video {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .download-buttons {
+            margin-top: 12px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 10px 16px;
+            background-color: #0066cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background-color: #0052a3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="media-container">
+    <!-- Standard HTML5 Video Player -->
+    <!-- Note: Modern browsers also include a built-in download button in the 'controls' menu by default -->
+    <video controls>
+        <source src="media/my-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Custom Download Links -->
+    <div class="download-buttons">
+        <a href="media/my-video.mp4" download="My_Video.mp4" class="btn">Download MP4</a>
+        <a href="media/my-audio.mp3" download="My_Audio.mp3" class="btn">Download MP3</a>
+    </div>
+</div>
+
+</body>
+</html>
